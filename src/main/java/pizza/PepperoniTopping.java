@@ -5,5 +5,13 @@ public class PepperoniTopping extends ToppingDecorator {
         super(pizza);
     }
 
-    // TODO: override getDescription() and getCost()
+    @Override
+    public String getDescription() {
+        return this.pizza.getDescription() + ", Pepperoni";
+    }
+
+    @Override
+    public double getCost() {
+        return this.pizza.getCost() + 2;
+    }
 }

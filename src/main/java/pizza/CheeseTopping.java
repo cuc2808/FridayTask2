@@ -3,7 +3,16 @@ package pizza;
 public class CheeseTopping extends ToppingDecorator {
     public CheeseTopping(Pizza pizza) {
         super(pizza);
+
     }
 
-    // TODO: override getDescription() and getCost()
+    @Override
+    public String getDescription() {
+        return this.pizza.getDescription() + ", Cheese";
+    }
+
+    @Override
+    public double getCost() {
+        return this.pizza.getCost() + 1.5;
+    }
 }

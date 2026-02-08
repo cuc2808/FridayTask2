@@ -14,6 +14,7 @@ public class Order {
 
     public void processOrder() {
         System.out.println("Order: " + pizza.getDescription() + " $" + pizza.getCost());
+        deliveryStrategy.deliver(this.pizza);
         // TODO: call deliver on the selected strategy
     }
 }

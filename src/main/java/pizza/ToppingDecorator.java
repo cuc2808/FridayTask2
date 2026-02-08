@@ -5,4 +5,6 @@ public abstract class ToppingDecorator implements Pizza {
     public ToppingDecorator(Pizza pizza) {
         this.pizza = pizza;
     }
+
+
 }

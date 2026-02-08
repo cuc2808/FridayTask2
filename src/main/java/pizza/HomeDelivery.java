@@ -1,5 +1,9 @@
 package pizza;
 
 public class HomeDelivery implements DeliveryStrategy {
-    // TODO: implement deliver(Pizza pizza)
+    @Override
+    public void deliver(Pizza pizza) {
+        System.out.println("Delivery method: Home Delivery Selected. Your Pizza will arrive soon.");
+
+    }
 }
